@@ -1,0 +1,1 @@
+export const BASE_URL = 'https://opendb.inpa.gov.br/api/v0/';
